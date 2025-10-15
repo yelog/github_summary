@@ -35,35 +35,40 @@ sh github_summary.sh yelog
 ## 📄 Sample Output
 ```text
 > sh github_summary.sh yelog
-Repository                                    Stars      Forks
-hexo-theme-3-hexo                               726        209
-layui-soul-table                                553        150
-layui-select-multiple                           173        144
-layui-table-merge                                89         61
-vim-flash                                        54          3
-TableGenerator                                   44         11
-i18n.nvim                                        38          1
-layui-soul-table-java                            26          8
-marklive.nvim                                    15          2
-yelog.github.io                                  12          2
-blog                                              3         10
-hexo-theme-yelog                                  3          3
-ssm                                               1          1
-swing-qq                                          1          2
-.config                                           0          0
-ant-design-vue                                    0          0
-assets                                            0          0
-awesome-neovim                                    0          0
-ideavim-better-cmd                                0          0
-markdown-preview.nvim                             0          0
-mini-redis-desktop                                0          0
-mysql2postgresql-jdbc-agent                       0          0
-rust-redis-desktop                                0          1
-vue-soul-ui                                       0          1
-vue-sql-editor                                    0          0
-website                                           0          0
-yelog                                             0          0
-总计                                         1738        609
++-----------------------------+-------+-------+
+| Repository                  | Stars | Forks |
++-----------------------------+-------+-------+
+| hexo-theme-3-hexo           |   726 |   209 |
+| layui-soul-table            |   553 |   150 |
+| layui-select-multiple       |   173 |   144 |
+| layui-table-merge           |    89 |    61 |
+| vim-flash                   |    54 |     3 |
+| TableGenerator              |    44 |    11 |
+| i18n.nvim                   |    38 |     1 |
+| layui-soul-table-java       |    26 |     8 |
+| marklive.nvim               |    15 |     2 |
+| yelog.github.io             |    12 |     2 |
+| blog                        |     3 |    10 |
+| hexo-theme-yelog            |     3 |     3 |
+| ssm                         |     1 |     1 |
+| swing-qq                    |     1 |     2 |
+| .config                     |     0 |     0 |
+| ant-design-vue              |     0 |     0 |
+| assets                      |     0 |     0 |
+| awesome-neovim              |     0 |     0 |
+| github_summary              |     0 |     0 |
+| ideavim-better-cmd          |     0 |     0 |
+| markdown-preview.nvim       |     0 |     0 |
+| mini-redis-desktop          |     0 |     0 |
+| mysql2postgresql-jdbc-agent |     0 |     0 |
+| rust-redis-desktop          |     0 |     1 |
+| vue-soul-ui                 |     0 |     1 |
+| vue-sql-editor              |     0 |     0 |
+| website                     |     0 |     0 |
+| yelog                       |     0 |     0 |
++-----------------------------+-------+-------+
+| Total                       |  1738 |   609 |
++-----------------------------+-------+-------+
 ```
 
 ## 🧑‍💻 Development Notes
