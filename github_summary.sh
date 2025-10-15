@@ -6,13 +6,13 @@ if set -o pipefail 2>/dev/null; then
 fi
 
 if [ "$#" -ne 1 ]; then
-  echo "用法: $0 <github-username>" >&2
+  echo "Usage: $0 <github-username>" >&2
   exit 1
 fi
 
 for cmd in curl jq; do
   if ! command -v "$cmd" >/dev/null 2>&1; then
-    echo "错误: 需要命令 $cmd，请先安装。" >&2
+    echo "Error: command $cmd is required. Please install it first." >&2
     exit 1
   fi
 done
@@ -41,9 +41,9 @@ while :; do
   if [ "$http_status" != "200" ]; then
     message="$(printf '%s' "$body" | jq -r '.message // empty')"
     if [ -n "$message" ]; then
-      echo "请求失败: ${message}" >&2
+      echo "Request failed: ${message}" >&2
     else
-      echo "请求失败，HTTP 状态码: ${http_status}" >&2
+      echo "Request failed, HTTP status code: ${http_status}" >&2
     fi
     exit 1
   fi
